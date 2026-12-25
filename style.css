@@ -22,7 +22,7 @@ a{color:inherit}
 /* the Play button: a fat arcade key */
 .play{display:inline-block;background:var(--gold);color:#1a0d08;font-weight:700;font-size:22px;line-height:1.2;text-decoration:none;padding:17px 32px 18px;border-radius:12px;box-shadow:0 7px 0 #a85a12,0 14px 30px #0006;transition:transform .08s,box-shadow .08s}
 .play:hover{background:#ffd566}.play:active{transform:translateY(6px);box-shadow:0 1px 0 #a85a12}
-.play.small{font-size:16px;padding:9px 18px 10px;border-radius:9px;box-shadow:0 4px 0 #a85a12}
+.play.small{white-space:nowrap;font-size:16px;padding:9px 18px 10px;border-radius:9px;box-shadow:0 4px 0 #a85a12}
 
 #bar{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;gap:28px;padding:9px var(--gut) 12px;transition:background .25s}
 #bar.solid{background:#0a0910f2;box-shadow:0 2px 0 var(--pink)}
@@ -45,6 +45,11 @@ nav{display:flex;gap:4px}nav a{text-decoration:none;font-weight:600;padding:9px 
 .jet{position:absolute;z-index:2;animation:hover 4.4s ease-in-out infinite}
 .j1{width:min(14vw,24svh);right:2.5vw;top:12%}.j2{width:min(6vw,10svh);right:37vw;top:16%;animation-delay:-1.4s}.j3{width:min(4.4vw,7svh);right:27vw;top:11%;scale:-1 1;animation-delay:-3s}
 @keyframes hover{50%{transform:translateY(-16px)}}
+
+/* Roblox's official badge. Their rules: bottom corner or middle of the picture, smaller than our title, clear of it, never edited, tilted or shadowed
+   (Game Pictures/Kits/Website kit/roblox badge). The plain Roblox logo isn't allowed */
+.badge{display:block;width:150px;line-height:0}.badge img{width:100%;height:auto}
+.hero .badge{position:absolute;z-index:4;left:var(--gut);bottom:26px;width:clamp(140px,12vw,176px)}
 
 /* 2 the big screen */
 .arena{position:relative;background:linear-gradient(#1b2463,#0b1036 46%,#070920);border-top:5px solid var(--pink);padding:92px 0 clamp(60px,8vw,110px)}
@@ -179,10 +184,10 @@ output{display:block;font:400 24px/1.2 var(--loud);letter-spacing:.02em;color:#b
 .social a:hover,.social button:hover{background:#1b1722;color:#fbf6e6}.social svg{width:22px;height:22px;fill:currentColor}.social i{font-style:normal;font-weight:400}
 
 footer{background:var(--ink);border-top:5px solid var(--gold);padding-block:44px 90px;font-size:17px}
-footer .wrap{display:grid;grid-template-columns:auto auto 1fr;gap:26px 60px;align-items:center}
+footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:26px 60px;align-items:center}
 .gauge{display:flex;gap:18px;align-items:center}.gauge svg{width:112px;fill:none;stroke-width:11}
 .gauge b{display:block}#tap{background:none;border:0;padding:8px 0;text-decoration:underline;text-underline-offset:4px}
-.legal{font-size:15px;color:#b9bccb}
+.legal{grid-column:1/-1;max-width:100ch;font-size:15px;color:#b9bccb}
 
 @media(max-width:980px){nav{display:none}.locker,.story{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}
   .ep{min-height:0;display:block}.ep .wrap{padding-block:0 56px}
@@ -196,8 +201,8 @@ footer .wrap{display:grid;grid-template-columns:auto auto 1fr;gap:26px 60px;alig
   body{font-size:17px}.mark span{font-size:12px}
   .hero{align-items:flex-start;max-height:none;min-height:640px}.hero::after{background:linear-gradient(#1a0d38d0,#1a0d3880 48%,#1a0d3800 66%)}
   .pitch{width:100%;padding-top:86px}.lead{margin:18px 0 20px}.fine{margin-top:18px}
-  .you{width:min(74vw,42svh);right:12vw;top:auto;bottom:7%}.j1{width:27vw;right:2vw;top:auto;bottom:39%}.j2{width:14vw;right:auto;left:5vw;top:auto;bottom:38%}.j3{display:none}
-  .sky img{object-position:50% 100%}.sun{display:none}
+  .you{width:min(62vw,36svh);right:3vw;top:auto;bottom:14%}.j1{width:20vw;right:2vw;top:auto;bottom:41%}.j2{width:12vw;right:auto;left:7vw;top:auto;bottom:34%}.j3{display:none}
+  .sky img{object-position:50% 100%}.sun{display:none}.hero .badge{width:128px;bottom:126px}
   .arena{padding-top:70px}.rig{grid-template-columns:minmax(0,1fr)}.fins{display:none}.screen{outline-width:8px;aspect-ratio:4/3.5}#big .set{inset:0 0 25%}#big .cap{height:25%;grid-template-columns:minmax(0,1fr);gap:4px;align-content:center}#big .cap b{justify-self:start;font-size:10px;padding:5px 8px}#big .cap p{font-size:17px}
   .ep1 .bg,.ep3 .bg,.ep1::before,.ep3::before{aspect-ratio:1}.ep1 .bg{object-position:41% 50%}.ep .wrap{padding-bottom:48px}.card>p{font-size:18px}
   .bubble{right:auto;left:18px;bottom:86%;font-size:24px}
@@ -209,4 +214,5 @@ footer .wrap{display:grid;grid-template-columns:auto auto 1fr;gap:26px 60px;alig
   #corner .set{inset:0 auto 0 0;width:142px}#corner .in{inset:auto;left:-14%;width:128%;top:9%;aspect-ratio:16/9;transform:none}
   #corner .cap{inset:0 0 0 142px;height:auto;border:0;border-left:3px solid var(--pink);display:block;padding:9px 40px 0 12px}#corner .cap b{display:inline-block;font-size:9px;padding:5px 7px;margin-bottom:5px}#corner .cap p{font-size:16px;line-height:1.18}
 }
+@media(max-width:760px) and (max-height:740px){.you{width:44vw;right:1vw;bottom:15%}.j1,.j2{display:none}.lead{font-size:19px;margin:14px 0 16px}.fine{font-size:15px;margin-top:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.pop{display:none}}
