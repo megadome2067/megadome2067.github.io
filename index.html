@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MEGADOME 2067</title>
+<meta name="claude:search" content="Landing page for MEGADOME 2067, a jetpack shooter on Roblox set inside a deadly game show. Two robot TV hosts present the page and argue as you scroll. It shows the episodes, guns, jetpacks and city, has a playable ad-shooting mini-game, and links to play the game. Bright retro TV look with chrome gold lettering.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A jetpack shooter set inside the deadliest game show of 2067. Free to play on Roblox. Smile, you're on TV.">
+<meta name="theme-color" content="#0a0910">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MEGADOME 2067">
+<meta property="og:description" content="Strap on a jetpack. Survive the show. Smile, you're on TV.">
+<meta property="og:url" content="https://megadome2067.github.io/">
+<meta property="og:image" content="https://megadome2067.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/megacorp.png">
+<link rel="preload" href="fonts/michroma-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#show">Skip to the show</a>
+
+<header id="bar">
+  <a class="mark" href="#top"><img src="img/megacorp.png" alt="" width="34" height="34"><span>MEGADOME 2067</span></a>
+  <nav aria-label="Page">
+    <a href="#episodes">Episodes</a><a href="#guns">Guns</a><a href="#packs">Jetpacks</a><a href="#ads">Ad break</a><a href="#city">City</a>
+  </nav>
+  <a class="play small" data-play href="https://www.roblox.com/games/123611681556588">Play free</a>
+</header>
+
+<main>
+<!-- 1 · the opening shot -->
+<section id="top" class="hero" data-says="hello">
+  <picture class="sky"><source media="(max-width:760px)" srcset="img/sky-m.webp"><img src="img/sky.webp" alt="" fetchpriority="high"></picture>
+  <div class="sun" aria-hidden="true"></div>
+  <img class="jet j1" src="img/jet1.webp" alt=""><img class="jet j2" src="img/jet2.webp" alt=""><img class="jet j3" src="img/jet2.webp" alt="">
+  <img class="you" src="img/contestant.webp" alt="A contestant in an orange jetpack, number 0417, flying over the city with MEGACORP's robot Agents closing in">
+  <div class="pitch">
+    <h1 aria-label="MEGADOME 2067"><svg viewBox="-16 18 1036 262" aria-hidden="true" font-family="Michroma">
+      <defs>
+        <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".36" stop-color="#ffe9b0"/><stop offset=".52" stop-color="#ffc43c"/><stop offset=".56" stop-color="#a85a12"/><stop offset=".72" stop-color="#ffb640"/><stop offset="1" stop-color="#fff3cf"/></linearGradient>
+        <filter id="neon" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+      </defs>
+      <g font-size="137"><text x="0" y="155" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="#130d33" stroke="#130d33" stroke-width="20" stroke-linejoin="round">MEGADOME</text>
+      <text x="0" y="150" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#chrome)" stroke="url(#chrome)" stroke-width="7" stroke-linejoin="round">MEGADOME</text></g>
+      <g font-size="96"><text x="4" y="262" textLength="330" lengthAdjust="spacingAndGlyphs" fill="#ff2fae" stroke="#ff2fae" stroke-width="22" filter="url(#neon)" opacity=".95">2067</text>
+      <text x="4" y="262" textLength="330" lengthAdjust="spacingAndGlyphs" fill="#1a0d38" stroke="#1a0d38" stroke-width="17" stroke-linejoin="round">2067</text>
+      <text x="4" y="262" textLength="330" lengthAdjust="spacingAndGlyphs" fill="#5cf4ff" stroke="#5cf4ff" stroke-width="5" stroke-linejoin="round">2067</text></g>
+    </svg></h1>
+    <p class="lead">Strap on a jetpack. Survive the show.<br>Smile, you're on TV.</p>
+    <a class="play" data-play href="https://www.roblox.com/games/123611681556588">Play free on Roblox</a>
+    <p class="fine">For now, Roblox lets in age-checked players aged 16 and over.</p>
+  </div>
+</section>
+
+<!-- 2 · the big screen -->
+<section id="show" class="arena" data-says="none">
+  <div class="rig">
+    <i class="fins" aria-hidden="true"></i>
+    <div class="screen" id="big"><div class="toptag"><b>Live</b><span>A MEGACORP production</span></div></div>
+    <i class="fins r" aria-hidden="true"></i>
+  </div>
+  <div class="controls">
+    <button id="heckle" type="button">Heckle the hosts</button>
+    <button id="watch" type="button" hidden aria-pressed="false">Watch the gameplay</button>
+    <button id="voices" type="button" aria-pressed="false">Voices: off</button>
+  </div>
+  <div class="wrap story">
+    <h2>It's the most dangerous show on television. You're the guest.</h2>
+    <div>
+      <p>MEGACORP owns the city, the air, the burgers and the evening schedule. Every night it straps a jetpack to somebody ordinary and lets its robots loose on them.</p>
+      <p>You get the jetpack, two guns and a grenade. Fly, slide, finish them off by hand, and eat a bowl of ramen halfway through if you're feeling peckish. They get everything else.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · tonight's schedule -->
+<div id="episodes">
+<section class="ep ep1" data-says="ep1">
+  <img class="bg" src="img/megabot.webp" alt="Megabot, a giant red robot carrying a MEGABURGER advert as a shield, standing in the Robodrome" loading="lazy">
+  <div class="wrap"><div class="card">
+    <p class="when">Episode 1, now showing</p>
+    <h2>ROBODROME</h2>
+    <p>Ten waves of Agents in an arena that joins in. The floor turns to lava. Lasers sweep the room. There are panthers. After wave five there's an ad break, and you're expected to shoot the ads.</p>
+    <p>Wave ten is Megabot: forty tons, one shield, and a sponsor.</p>
+    <blockquote>"Has anyone beaten the Megabot?"<br>"Including today?"</blockquote>
+  </div></div>
+</section>
+
+<section class="ep ep2" data-says="ep2">
+  <img class="bg" src="img/bowl.webp" alt="The MEGABOWL, an indoor ballpark under a closed roof" loading="lazy">
+  <div class="wrap">
+    <div class="card">
+      <p class="when">Episode 2, now showing</p>
+      <h2>MEGABOWL</h2>
+      <p>This is Coach Gridlock's bowl, and the robots in helmets are his Gorillas. He changes the sport whenever he's losing, so he changes it a lot.</p>
+      <table class="score">
+        <caption>Today's fixtures</caption>
+        <tr><th scope="row">1 to 3</th><td>Baseball, with a cannon</td></tr>
+        <tr><th scope="row">4, 5</th><td>Dodgeball</td></tr>
+        <tr><th scope="row">6</th><td>The roof opens. Jetpacks</td></tr>
+        <tr><th scope="row">7</th><td>Bombs</td></tr>
+        <tr><th scope="row">8</th><td>Cats, by parachute</td></tr>
+        <tr><th scope="row">9</th><td>All of the above</td></tr>
+        <tr><th scope="row">10</th><td>Coach, on ice</td></tr>
+      </table>
+      <p class="note">Beat Megabot first and the gate opens.</p>
+    </div>
+  </div>
+  <div class="coach">
+    <p class="bubble" id="coachsays">You call that scrolling?</p>
+    <button type="button" id="coach" aria-label="Talk back to Coach Gridlock"><img src="img/coach.webp" alt="" width="1487" height="747" loading="lazy"><span>Talk back</span></button>
+  </div>
+</section>
+
+<section class="ep ep3" data-says="ep3">
+  <img class="bg" src="img/tower.webp" alt="The MEGATOWER, half built on its own island at sunset, with the last letter of its sign still hanging from a crane" loading="lazy">
+  <div class="wrap"><div class="card">
+    <p class="when">Episode 3, coming soon</p>
+    <h2>MEGATOWER</h2>
+    <p>It'll be the tallest show in the city once somebody puts the R on. You can already fly out and stand on it. The builders would rather you didn't.</p>
+  </div></div>
+</section>
+</div>
+
+<!-- 4 · the green room -->
+<section id="guns" class="guns" data-says="guns">
+  <div class="wrap">
+    <h2>One light, one heavy, one to throw</h2>
+    <p class="sub">Pick your three in the Green Room before the show. The first of each kind is free. The rest you earn.</p>
+    <div class="locker">
+      <div class="grid" id="gungrid"></div>
+      <div class="detail" id="gun" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="packs" class="packs" data-says="packs">
+  <div class="wrap head"><div><h2>Look good on the way down</h2>
+    <p class="sub">There are more than fifty jetpacks. You start in the orange one, which belongs to MEGACORP and has to be returned.</p></div>
+    <div class="arrows"><button type="button" id="prev" aria-label="Earlier jetpacks">&#8592;</button><button type="button" id="next" aria-label="More jetpacks">&#8594;</button></div></div>
+  <ul class="rack" id="rack" tabindex="0" aria-label="Jetpacks"></ul>
+</section>
+
+<!-- 5 · the ad break -->
+<section id="ads" class="ads" data-says="ads">
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="head"><div><h2>We'll be right back after these messages</h2>
+      <p class="sub">Shoot the ads. Gold ones pay extra. Red ones cost you.</p></div>
+      <p class="tally"><span><b id="score">0</b> CR</span><span><b id="clock">30</b> s</span></p></div>
+    <div class="range" id="range"><div class="standby" id="standby"><p id="verdict">Please stand by</p><p id="verdict2">Thirty seconds of adverts. You have a gun. This is the best ad break you'll ever have.</p><button class="go" type="button" id="go">Start the ads</button></div></div>
+  </div>
+</section>
+
+<!-- 6 · the city -->
+<section id="city" class="city" data-says="city">
+  <div class="wrap">
+    <h2>Between shows, there's a city</h2>
+    <p class="sub">It's sealed under a dome, for your safety. You can fly anywhere in it.</p>
+    <div class="places">
+      <figure class="a"><img src="img/jazz.webp" loading="lazy" alt="A robot trio on double bass, saxophone and guitar at The Blown Fuse"><figcaption><b>The Blown Fuse</b>Live jazz, fizzy coolant, and Lou, who'll improve your jetpack once you've found his briefcase.</figcaption></figure>
+      <figure class="b"><img src="img/shake.webp" loading="lazy" alt="Malton, a robot with a blender for a head, behind the counter at Cloud 9 Shakes"><figcaption><b>Cloud 9 Shakes</b>"The view's free. The shakes aren't." Malton has a blender for a head and was told to smile.</figcaption></figure>
+      <figure class="c"><img src="img/ramen.webp" loading="lazy" alt="The front of Hachibot Ramen, with red lanterns"><figcaption><b>Hachibot Ramen</b>Take one into a fight. The chilli oil makes you hit 30% harder for 20 seconds, which is more than most lunches manage.</figcaption></figure>
+      <figure class="d"><img src="img/cab.webp" loading="lazy" alt="Two yellow hover cabs parked outside the arcade"><figcaption><b>Follow that cab</b>The driver's done a runner. Bump it three times to stop it. It's one of the city's flying challenges, and the only one that's a crime.</figcaption></figure>
+    </div>
+    <p class="duo"><b>Bring a friend.</b> Both episodes play for two. Come alone and you'll get ECHO, a robot who means well.</p>
+  </div>
+</section>
+
+<!-- 7 · the form -->
+<section id="sign" class="sign" data-says="sign">
+  <div class="paper">
+    <img src="img/megacorp.png" alt="" width="64" height="64">
+    <h2>Contestant release form</h2>
+    <p>I, the undersigned, agree to be on television. I understand that the robots are real, the applause is a recording, and the hosts have been like this for years.</p>
+    <fieldset id="limb"><legend>Limb I could manage without</legend>
+      <label><input type="radio" name="limb" id="limb1" value="Noted. We'll start with that one.">Left arm</label>
+      <label><input type="radio" name="limb" id="limb2" value="Bold. You'll want that for the trigger.">Right arm</label>
+      <label><input type="radio" name="limb" id="limb3" value="Everybody says that until wave four.">I'd like to keep them all</label>
+      <output id="limbsays">Press hard. Coach needs the carbon copy.</output>
+    </fieldset>
+    <a class="play" data-play href="https://www.roblox.com/games/123611681556588">Sign and play free</a>
+    <div class="social"><span id="twitter"></span><span id="discord"></span></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="gauge">
+      <svg viewBox="0 0 120 70" role="img" aria-label="Air gauge, needle on Excellent"><path d="M12 62a48 48 0 0 1 24-41.6" stroke="#ff3c32"/><path d="M36 20.4a48 48 0 0 1 48 0" stroke="#ffb040"/><path d="M84 20.4A48 48 0 0 1 108 62" stroke="#3caa69"/><path d="M60 62 96 41" stroke="#ebebf0" stroke-width="4"/><circle cx="60" cy="62" r="6" fill="#ebebf0"/></svg>
+      <p><b>Air quality today: excellent</b><button type="button" id="tap">Tap the gauge</button></p>
+    </div>
+    <p>MEGACORP. We own the show. And you.<br>Thank you for your compliance.</p>
+    <p class="legal">MEGADOME 2067 is an independent game on Roblox, free to play with optional Robux purchases. It isn't made or endorsed by Roblox Corporation. MEGACORP isn't real, and neither are its burgers.</p>
+  </div>
+</footer>
+
+<!-- the hosts' corner window: only while they're talking -->
+<aside id="corner" aria-label="Bob and Gloria, your hosts" hidden><button type="button" id="off" aria-label="Turn the hosts off">&#215;</button></aside>
+<button type="button" id="on" hidden>Bring back Bob and Gloria</button>
+
+<script src="config.js"></script>
+<script src="show.js"></script>
+</body>
+</html>
