@@ -11,7 +11,7 @@ const SAYS = {
   hello: [["G", "Oh look, a new contestant."], ["B", "A fresh face! Welcome to the MEGADOME!", "brow"], ["G", "It's a website, Bob."], ["B", "A fresh BROWSER!", "slide"]],
   ep1: [["B", "Please welcome... forty tons of MEGABOT!", "brow"], ["G", "Run."]],
   ep2: [["B", "Coach! What are we playing today?"], ["G", "Whatever he isn't losing at."], ["B", "So... nothing yet?", "slide"]],
-  ep3: [["B", "Episode Three! It's nearly finished!", "brow"], ["G", "It's missing an R, Bob."], ["B", "It's missing a ROOF!", "wigoff"]],
+  ep3: [["B", "Episode Three! The MEGATOWER is OPEN!", "brow"], ["G", "It's still missing an R, Bob."], ["B", "It's missing a ROOF!", "wigoff"]],
   guns: [["B", "Pick a gun! Any gun!", "brow"], ["G", "Not that end, Bob."]],
   packs: [["B", "Is that a BOB JUNKHOUSE jetpack?!", "brow"], ["G", "Somebody had to."], ["B", "It's SOLD OUT!"], ["G", "We made one."]],
   ads: [["B", "We're experiencing tech-tech-tech-", "glitch"], ["G", "Shoot the ads. Not the red ones."]],
@@ -214,14 +214,15 @@ const GUNS = {
     ["BUZZSAW", "buzzsaw", 1200, "Full-auto machine pistol. Get close and shred, but fire in bursts or it overheats.", { Power: 2, Speed: 5, Range: 2, Ammo: 3, Melee: 2 }],
     ["MEGASHOT", "twoforone", 1600, "Up close it takes limbs off, or a head. Fired in mid-air, the kick throws you clear.", { Power: 5, Speed: 2, Range: 1, Ammo: 2, Melee: 2 }],
     ["BANKSHOT", "bankshot", 2000, "Sends an Agent flying. Bank it off a wall, or into its friends.", { Power: 4, Speed: 2, Range: 3, Ammo: 2, Melee: 1 }],
+    ["GOO GUN", "goo", 2200, "Corrosive goo. A few blobs keep eating an Agent long after you've gone. Spray the floor and nobody crosses it for free.", { Power: 3, Speed: 3, Range: 2, Ammo: 2, Melee: 2 }],
     ["SWARM", "swarm", 2500, "Crystal darts that chase the Agent in your sights. Five stuck in one and they all go off.", { Power: 3, Speed: 5, Range: 3, Ammo: 2, Melee: 2 }],
-    ["REPO", "repo", 2800, "Hooks an Agent out of its cover and drops it at your feet.", { Power: 1, Speed: 1, Range: 2, Ammo: 2, Melee: 3 }]],
+    ["REPO", "repo", 2800, "Claws an Agent to your feet, or a drone out of the sky. Every bash spins it round to a laser pistol, and back.", { Power: 2, Speed: 3, Range: 3, Ammo: 4, Melee: 3 }]],
   Heavy: [
     ["MEGARIFLE", "rifle", 0, "Scoped three-shot bursts. A burst to the head drops an Agent.", { Power: 4, Speed: 3, Range: 5, Ammo: 3, Melee: 3 }],
     ["ARC CASTER", "arc", 1500, "Short-circuits Agents and holds them in the air. Set them up, finish them off.", { Power: 1, Speed: 1, Range: 3, Ammo: 1, Melee: 3 }],
     ["LONGSHOT", "longshot", 3000, "Bolt-action sniper with a full scope. One to the head drops an Agent. Hold still and the aim steadies.", { Power: 5, Speed: 1, Range: 5, Ammo: 1, Melee: 3 }],
     ["BOOM TUBE", "thundertube", 3500, "One rocket at a time. Fire it at your feet to rocket jump.", { Power: 5, Speed: 1, Range: 3, Ammo: 1, Melee: 5 }],
-    ["OVERTIME", "overtime", 4500, "Spins up, then flattens Agents and cover alike. You walk, not run.", { Power: 4, Speed: 5, Range: 3, Ammo: 5, Melee: 4 }],
+    ["OVERTIME", "overtime", 4500, "Spins up, then flattens Agents and cover alike. You walk, not run. Never let go and it overheats.", { Power: 4, Speed: 5, Range: 3, Ammo: 5, Melee: 4 }],
     ["MEGASWORD", "megasword", 6000, "Get close until the M flashes red, then strike: you lunge and slice any Agent in half.", { Power: 5, Speed: 4, Range: 1, Ammo: 2, Melee: 5 }]],
   Throw: [
     ["GRENADE", "grenade", 0, "Bounces, then a big blast. Clears a crowd out of cover.", { Power: 4, Blast: 5, Throw: 5 }],
@@ -237,7 +238,7 @@ function gun(i) {
   for (const b of $("gungrid").querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.g == i);
 }
 $("gungrid").onclick = e => { const b = e.target.closest("button"); if (b) gun(b.dataset.g); };
-gun(11);
+gun(12); // (the MEGASWORD)
 
 /* ---------- the jetpacks ---------- */
 const PACKS = [
